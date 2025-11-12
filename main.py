@@ -7,6 +7,7 @@ def get_list_of_games(api_key):
         'key': api_key,
         'genres': 'strategy',
         'page_size': 10,
+        'metacritic': '80,100',
         'ordering': '-metacritic',
         'tags': 'multiplayer'
     }
@@ -33,6 +34,7 @@ def main():
         print(f"""Название игры: {game['name']}
 Дата выхода: {game['released']}
 Ссылка на игру: https://rawg.io/games/{game['slug']}
+Оценка Metacritic: {game['metacritic']}
 Скриншоты из игры:
 {'\n'.join(screenshots)}
 Где купить:
